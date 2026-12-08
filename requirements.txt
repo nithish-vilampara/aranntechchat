@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+httpx
+langchain
+langchain-anthropic
+langchain-core
+langchain-text-splitters
+rank-bm25
